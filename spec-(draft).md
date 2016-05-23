@@ -1,7 +1,7 @@
 # Ｘ言語　仕様書　（策定中）
 ## X Language Specification (draft)
 
-### 基本構文(Basic Statement)
+### [基本構文(Basic Statement)](Statement)
 
 * 宣言(declare)
 
@@ -25,7 +25,7 @@
 
   &lt;!-- comment --&gt;
 
-* リテラル値(x-literal value)
+* [リテラル値(x-literal value)](x literal)
 
   
 
@@ -59,3 +59,4 @@
 
  * continue element
  
+### 演算子構文(Operator Syntax)
