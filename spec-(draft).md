@@ -9,9 +9,9 @@
 
 * 要素ノード(elements node)
 
-  <element-name attribute-name="attribute-value">text node</element-name>
+  &lt;element-name attribute-name="attribute-value"&gt;text node&lt;/element-name&gt;
 
-  <element-name attribute-name="attribute-value" />
+  &lt;element-name attribute-name="attribute-value" /&gt;
 
 * 属性ノード(attributes node)
 
@@ -19,11 +19,11 @@
 
 * テキストノード(text node)
 
-  <![CDATA[  ]]>
+  <![CDATA[ text or literal ]]>
 
 * コメントノード(comment node)
 
-  <!--  -->
+  &lt;!-- comment --&gt;
 
 * リテラル値(x-literal value)
 
