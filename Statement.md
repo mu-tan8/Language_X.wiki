@@ -74,4 +74,4 @@
 
 * リテラル値(x-literal value)
 
-  x-literalを参照せよ。
+  [x-literal](x literal)を参照せよ。
