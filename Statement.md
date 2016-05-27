@@ -20,7 +20,7 @@
 
   encodingは、文書自体の文字コードを示すものである。（省略できるが、
 
-  省略すると文字コードはUTF-8として認識される）
+  省略すると文字コードは**UTF-8**として認識される）
 
 * **要素ノード(element nodes)**
 
@@ -40,9 +40,9 @@
 
   以下は、その書式である。
 
-  **&lt;element-name&gt;**element-value**&lt;/element-name&gt;**
+  **&lt;_element-name_&gt;**_element-value_**&lt;/_element-name_&gt;**
 
-  **&lt;element-name** attribute-name="attribute-value" **/&gt;**
+  **&lt;_element-name_** attribute-name="attribute-value" **/&gt;**
 
   上の書式は要素の値を持つ要素の書式であり、その下の書式は
 
@@ -88,6 +88,10 @@
 
   _scheme_://_virtualhostname_/_path_/
 
+  名前空間ノードは、一つの要素ノードに一対の組のノードを複数含む
+
+  ことができる。
+
 * **属性ノード(attribute nodes)**
 
   属性ノードとは、その**要素ノードが持っている名前付きの値を持つノード**である。
@@ -96,7 +100,13 @@
 
   X言語においても同じ扱いである。
 
-  書式は要素ノードにある例と同様である。
+  書式は要素ノードを含めて以下となる。
+
+  &lt;element-name **_attribute-name_="_attribute-value_"** /&gt;
+
+  属性ノードは、一つの要素ノードに一対の組のノードを複数含む
+
+  ことができる。
 
 * **テキストノード(text node)**
 
@@ -108,17 +118,23 @@
 
   以下の**CDATAセクションという書式で括る必要がある**。
 
-  **<![CDATA[** text or literal **]]>**
+  **<![CDATA[** _text or literal_ **]]>**
 
 * **コメントノード(comment node)**
 
   コメントノードとは、**XML文書として認識されないノード**である。
 
+  コメントノードは、**他のノードそのものに含むことはできない**。
+
   X言語においても同様にこのノードの内容は認識されない。
 
   書式は以下である。
 
-  **&lt;!--** comment **--&gt;**
+  **&lt;!--** _comment_ **--&gt;**
+
+  コメントノードは例外を除いて任意の場所に複数含むことができる。
+
+  コメントノードの中に**コメントノードや--を含んではならない**。
 
 * **リテラル値(x-literal value)**
 
