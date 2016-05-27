@@ -9,7 +9,7 @@
 
 * **処理命令ノード(processing-instruction nodes)**
 
-  **<?_processing-insturction-name_ _processing-instruction-target_ ?>**
+  **<?_processing-instruction-name_ _processing-instruction-target_ ?>**
 
 * **要素ノード(element nodes)**
 
@@ -41,6 +41,8 @@
 
 ### 制御構文(Control Syntax)
 
+* include element
+
 * var element
 
 * const element
@@ -70,3 +72,10 @@
  * continue element
  
 ### 演算子構文(Operator Syntax)
+
+ * assign element
+
+ * value element
+
+ * calc element
+
