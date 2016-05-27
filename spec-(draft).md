@@ -5,25 +5,35 @@
 
 * 宣言(declare)
 
-  <?xml version="1.0" ?>
+  **<?xml version="1.0" encoding="_charset-name_" ?>**
 
-* 要素ノード(elements node)
+* 処理命令ノード(processing-instruction node)
 
-  &lt;element-name attribute-name="attribute-value"&gt;text node&lt;/element-name&gt;
+  **<?_processing-insturction-name_ _processing-instruction-target_ ?>**
 
-  &lt;element-name attribute-name="attribute-value" /&gt;
+* 要素ノード(element nodes)
 
-* 属性ノード(attributes node)
+  **&lt;_element-name_ &gt;**_element-value_**&lt;/_element-name_&gt;**
 
-  attribute-name="attribute-value"
+  **&lt;element-name /&gt;**
+
+* 名前空間ノード(namespace nodes)
+
+  &lt;**_prefix_:**element-name **xmlns:_prefix_="_URN_"** /&gt;
+
+  &lt;element-name **xmlns="URN"** /&gt;
+
+* 属性ノード(attribute nodes)
+
+  &lt;element-name **_attribute-name_="_attribute-value_"** /&gt;
 
 * テキストノード(text node)
 
-  <![CDATA[ text or literal ]]>
+  **<![CDATA[** _literal or text or others_ **]]>**
 
 * コメントノード(comment node)
 
-  &lt;!-- comment --&gt;
+  **&lt;!--** _comment_ **--&gt;**
 
 * [リテラル値(x-literal value)](x literal)
 
