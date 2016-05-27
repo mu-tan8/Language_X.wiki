@@ -13,7 +13,7 @@
 
 * **要素ノード(element nodes)**
 
-  **&lt;_element-name_ &gt;**_element-value_**&lt;/_element-name_&gt;**
+  **&lt;_element-name_&gt;**_element-value_**&lt;/_element-name_&gt;**
 
   **&lt;element-name /&gt;**
 
@@ -37,11 +37,23 @@
 
 * **[リテラル値(x-literal value)](x literal)**
 
-  
+  1.765432
+
+  'string'
+
+  $name[$index]
+
+  name($args)
+
+### 構造構文(Construct Syntax)  
+
+* processing element
+
+* package element
+
+ * include element
 
 ### 制御構文(Control Syntax)
-
-* include element
 
 * var element
 
