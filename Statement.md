@@ -12,11 +12,15 @@
 
   よって、X言語における宣言は以下のみである。
 
-  **<?xml version="1.0" _encoding="charset-name"_ ?>**
+  **<?xml version="1.0" encoding="_charset-name_" ?>**
 
   **xml宣言は**全てのX言語ソースコードにおいて**ファイルの先頭に必ず一つ**
 
   **書かなければならない**。
+
+  encodingは、文書自体の文字コードを示すものである。（省略できるが、
+
+  省略すると文字コードはUTF-8として認識される）
 
 * **要素ノード(element nodes)**
 
@@ -104,7 +108,7 @@
 
   以下の**CDATAセクションという書式で括る必要がある**。
 
-  <![CDATA[ text or literal ]]>
+  **<![CDATA[** text or literal **]]>**
 
 * **コメントノード(comment node)**
 
@@ -114,7 +118,7 @@
 
   書式は以下である。
 
-  &lt;!-- comment --&gt;
+  **&lt;!--** comment **--&gt;**
 
 * **リテラル値(x-literal value)**
 
