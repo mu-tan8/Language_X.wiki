@@ -12,7 +12,7 @@
 
   よって、X言語における宣言は以下のみである。
 
-  <?xml version="1.0" ?>
+  **<?xml version="1.0" _encoding="charset-name"_ ?>**
 
   **xml宣言は**全てのX言語ソースコードにおいて**ファイルの先頭に必ず一つ**
 
@@ -36,9 +36,9 @@
 
   以下は、その書式である。
 
-  &lt;element-name&gt;element-value&lt;/element-name&gt;
+  **&lt;element-name&gt;**element-value**&lt;/element-name&gt;**
 
-  &lt;element-name attribute-name="attribute-value" /&gt;
+  **&lt;element-name** attribute-name="attribute-value" **/&gt;**
 
   上の書式は要素の値を持つ要素の書式であり、その下の書式は
 
@@ -54,17 +54,17 @@
 
   また、**名前空間ノードの値にはいかなる他のノードを持つこともできない**。
 
-  X言語のソースファイルにはソースファイルとその他のXML文書を同時に含むことが
+  X言語のソースファイルには**プログラムソースとその他のXML文書を同時に含むことが**
 
-  できるため、区別するために名前空間ノードが必要となる。
+  **できる**ため、区別するために名前空間ノードが必要となる。
 
   （但し、正式な名前空間はまだ決まっていない）
 
   名前空間の一般的な書式は要素ノードを含めて以下である。
 
-  &lt;_prefix_:element-name xmlns:_prefix_="_URN_" /&gt;
+  &lt;**_prefix_:**element-name **xmlns:_prefix_="_URN_"** /&gt;
 
-  &lt;element-name xmlns="_URN_" /&gt;
+  &lt;element-name **xmlns="_URN_"** /&gt;
 
   上の書式の_prefix_とは**_URN_に紐付いた_URN_のエイリアスとなる名前**である。
 
