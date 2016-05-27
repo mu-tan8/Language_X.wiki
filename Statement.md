@@ -30,7 +30,7 @@
 
   X言語では特に処理命令を規定していないため、そのまま出力される。
 
-  以下は、一般的な処理命令ノードである。
+  処理命令の一般的な書式は以下である。
 
   **<?_processing-instruction-name_ _processing-instruction-target_ ?>**
 
