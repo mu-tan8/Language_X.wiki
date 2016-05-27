@@ -3,39 +3,39 @@
 
 ### [基本構文(Basic Statement)](Statement)
 
-* 宣言(declare)
+* **宣言(declare)**
 
   **<?xml version="1.0" encoding="_charset-name_" ?>**
 
-* 処理命令ノード(processing-instruction node)
+* **処理命令ノード(processing-instruction nodes)**
 
   **<?_processing-insturction-name_ _processing-instruction-target_ ?>**
 
-* 要素ノード(element nodes)
+* **要素ノード(element nodes)**
 
   **&lt;_element-name_ &gt;**_element-value_**&lt;/_element-name_&gt;**
 
   **&lt;element-name /&gt;**
 
-* 名前空間ノード(namespace nodes)
+* **名前空間ノード(namespace nodes)**
 
   &lt;**_prefix_:**element-name **xmlns:_prefix_="_URN_"** /&gt;
 
-  &lt;element-name **xmlns="URN"** /&gt;
+  &lt;element-name **xmlns="_URN_"** /&gt;
 
-* 属性ノード(attribute nodes)
+* **属性ノード(attribute nodes)**
 
   &lt;element-name **_attribute-name_="_attribute-value_"** /&gt;
 
-* テキストノード(text node)
+* **テキストノード(text node)**
 
   **<![CDATA[** _literal or text or others_ **]]>**
 
-* コメントノード(comment node)
+* **コメントノード(comment nodes)**
 
   **&lt;!--** _comment_ **--&gt;**
 
-* [リテラル値(x-literal value)](x literal)
+* **[リテラル値(x-literal value)](x literal)**
 
   
 
