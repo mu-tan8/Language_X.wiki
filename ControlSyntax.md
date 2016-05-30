@@ -156,11 +156,23 @@
 
   * 属性 (from to step) or (do test next) (required)
 
-    * (integer型) 初期値　from
+    * (value型) 初期値　from
 
-    * (integer型) 範囲値　to 
+      * 値
+
+        * (integer型) 繰り返す前の値（変数は整数値になる）
+
+    * (value型) 範囲値　to 
+
+      *値
+
+        * (integer型) 繰り返しを終える値（変数は整数値になる）
 
     * (integer型) 増減値　step
+
+      * 値
+
+        * (integer型) 繰り返している間に初期値を変動させる値（負値も可）
 
     * (expr型) 初回実行式　do
 
