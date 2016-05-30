@@ -8,9 +8,9 @@
 
   * 属性
 
-    * 名前空間　xmlns (required)
+    * X言語名前空間　**xmlns (required)**
 
-      値：言語の名前空間。
+      値：X言語の名前空間URN。
 
   * 包摂可能な子要素
 
@@ -22,17 +22,17 @@
 
   * 属性
 
-    * 名前空間　xmlns (required)
+    * X言語名前空間　**xmlns (required)**
 
-      値：言語の名前空間。
+      値：X言語の名前空間URN。
 
-    * ライブラリ名　name (required)
+    * ライブラリ名　**name (required)**
 
       値：重複しないライブラリ名。
 
   * 包摂可能な子要素
 
-    func要素
+    * func要素
 
 * **インクルード要素　include element**
 
@@ -44,7 +44,7 @@
 
   * 属性
 
-    * ファイルパス　path (required)
+    * ファイルパス　**path (required)**
 
       値：XMLファイルのファイルパス。
 
