@@ -2,7 +2,7 @@
 
 * 変数宣言要素　var element
 
-* const element
+* 定数宣言要素　const element
 
   （未稿）
 
@@ -24,9 +24,9 @@
 
 * 繰り返し文要素　for element
 
-* 分岐繰り返し文要素　while element
+* 条件繰り返し文要素　while element
 
- * 中断要素　break element
+* 中断要素　break element
 
- * 再開要素　continue element
+* 再開要素　continue element
  
