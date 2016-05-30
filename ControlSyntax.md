@@ -108,13 +108,13 @@
 
 * **(element node型) 条件分岐要素　if element**
 
-  条件文を比較し、その論理値によって実行する要素を選択する要素。
+  条件式を比較し、その論理値によって実行する要素を選択する要素。
 
   真であれば真文要素を実行し、偽であれば偽文要素を実行する。
 
   * 属性
 
-    * (expr型) 条件文 **test (required)**
+    * **(expr型) 条件式 test (required)**
 
       * 値
 
@@ -128,15 +128,15 @@
 
  * **(element node型) 真文要素　then element**
 
-  条件分岐要素の条件文が真であった時に実行される要素。
+   条件分岐要素の条件式が真であった時に実行される要素。
 
-  親要素は必ず条件分岐要素(if element)でなければならない。
+   **親要素は必ず条件分岐要素(if element)でなければならない**。
 
  * **(element node型) 偽文要素　else element**
 
-  条件分岐要素の条件文が偽であった時に実行される要素。
+   条件分岐要素の条件式が偽であった時に実行される要素。
 
-  親要素は必ず条件分岐要素(if element)でなければならない。
+   **親要素は必ず条件分岐要素(if element)でなければならない**。
 
 * **値分岐要素　switch element**
 
@@ -148,9 +148,27 @@
 
  * **返値要素　return element**
 
-* **繰り返し文要素　for element**
+* **繰り返し要素　for element**
 
-* **条件繰り返し文要素　while element**
+* **(element nodes型)条件付き繰り返し要素　while element**
+
+  条件式を満たしている間、子要素を実行し続ける要素。
+
+  * 属性
+
+    * **(expr型) 条件式　test (required)**
+
+      * 値
+
+        (boolean型) 比較するリテラル条件文。論理値にキャストされる。
+
+  * 包摂可能な要素
+
+    * processing、package以外の要素、テキスト
+
+    * break element
+
+    * continue element
 
 * **中断要素　break element**
 
