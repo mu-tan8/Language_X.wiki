@@ -130,13 +130,13 @@
 
    条件分岐要素の条件式が真であった時に実行される要素。
 
-   **親要素は必ず条件分岐要素(if element)でなければならない**。
+    **親要素は必ず条件分岐要素(if element)でなければならない**。
 
  * **(element node型) 偽文要素　else element**
 
    条件分岐要素の条件式が偽であった時に実行される要素。
 
-   **親要素は必ず条件分岐要素(if element)でなければならない**。
+    **親要素は必ず条件分岐要素(if element)でなければならない**。
 
 * **値分岐要素　switch element**
 
@@ -150,7 +150,7 @@
 
 * **繰り返し要素　for element**
 
-* **(element nodes型)条件付き繰り返し要素　while element**
+* **(element nodes型) 条件付き繰り返し要素　while element**
 
   条件式を満たしている間、子要素を実行し続ける要素。
 
