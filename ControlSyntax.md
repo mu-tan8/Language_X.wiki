@@ -148,7 +148,33 @@
 
  * **返値要素　return element**
 
-* **繰り返し要素　for element**
+* **(element nodes型) 繰り返し要素　for element**
+
+  条件式を満たしている、或いは指定された値になるまでの間
+
+  子要素を実行し続ける要素。
+
+  * 属性 (from to step) or (do test next) (required)
+
+    * (integer型) 初期値　from
+
+    * (integer型) 範囲値　to 
+
+    * (integer型) 増減値　step
+
+    * (expr型) 初回実行式　do
+
+    * (expr型) 条件式　test
+
+    * (expr型) 増減式　next
+
+  * 包摂可能な要素
+
+    * processing、package以外の要素、テキスト
+
+    * break element
+
+    * continue element
 
 * **(element nodes型) 条件付き繰り返し要素　while element**
 
