@@ -144,9 +144,9 @@
 
  * **偽値文要素　default element**
 
-* **関数宣言要素　func element**
+* **(func型) 関数宣言要素　func element**
 
- * **返値要素　return element**
+ * **(value型) 返値要素　return element**
 
 * **(element nodes型) 繰り返し要素　for element**
 
@@ -164,7 +164,7 @@
 
     * (value型) 範囲値　to 
 
-      *値
+      * 値
 
         * (integer型) 繰り返しを終える値（変数は整数値になる）
 
