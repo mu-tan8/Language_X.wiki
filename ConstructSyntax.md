@@ -46,7 +46,7 @@
 
     &lt;package xmlns="http://mutan8.exout.net/x/" name="sub"&gt;
 
-        &lt;func name="hoge" type="void" arg="null" &gt;<*>...</*>&lt;/func&gt;
+      &lt;func name="hoge" type="void" arg="null" &gt;<*>...</*>&lt;/func&gt;
 
     &lt;/package&gt;
 
