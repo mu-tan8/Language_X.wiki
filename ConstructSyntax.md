@@ -18,7 +18,7 @@
 
   * 記述例
 
-    &lt;processing xmlns="http://mutan8.exout.net/x/"gt;&lt;/processing&gt;
+    &lt;processing xmlns="http://mutan8.exout.net/x/" &gt;&lt;/processing&gt;
 
 * **ライブラリコード要素　package element**
 
