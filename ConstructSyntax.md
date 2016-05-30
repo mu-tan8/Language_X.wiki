@@ -1,6 +1,6 @@
 # 構造構文(Construct Syntax)
 
-* **ソースコード要素　processing element**
+* **ソースコード要素　(element node) processing element**
 
   X言語のソースコードであることを明示するルート要素。
 
@@ -8,13 +8,13 @@
 
   * 属性
 
-    * X言語名前空間　**xmlns (required)**
+    * X言語名前空間　**(String型) xmlns (required)**
 
       値：X言語の名前空間URN。
 
   * 包摂可能な子要素
 
-    processing、package以外の全ての要素
+    (element node) processing、package以外の全ての要素
 
   * 記述例
 
@@ -28,17 +28,17 @@
 
   * 属性
 
-    * X言語名前空間　**xmlns (required)**
+    * X言語名前空間　**(String型) xmlns (required)**
 
       値：X言語の名前空間URN。
 
-    * ライブラリ名　**name (required)**
+    * ライブラリ名　**(String型) name (required)**
 
       値：重複しないライブラリ名。
 
   * 包摂可能な子要素
 
-    * func elements (multiple)
+    * (element node) func elements (multiple)
 
   * 記述例
 
@@ -50,7 +50,7 @@
 
     &lt;/package&gt;
 
-* **インクルード要素　include element**
+* **インクルード要素　(element node) include element**
 
   他のXMLファイルを読み込む要素。
 
@@ -60,7 +60,7 @@
 
   * 属性
 
-    * ファイルパス　**path (required)**
+    * ファイルパス　**(String型) path (required)**
 
       値：XMLファイルのファイルパス。
 
@@ -68,7 +68,7 @@
 
   * 包摂可能な子要素
 
-    なし（空要素）
+    (void) なし（空要素）
 
   * 記述例
 
