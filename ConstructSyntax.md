@@ -38,7 +38,7 @@
 
   * 包摂可能な子要素
 
-    * func要素
+    * func elements (multiple)
 
   * 記述例
 
