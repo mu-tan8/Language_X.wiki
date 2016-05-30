@@ -19,6 +19,7 @@
   * 記述例
 
     <?xml version="1.0" ?>
+
     &lt;processing xmlns="http://mutan8.exout.net/x/"&gt;<*>...</*>&lt;/processing&gt;
 
 * **ライブラリコード要素　package element**
@@ -41,8 +42,12 @@
 
   * 記述例
 
+    <?xml version="1.0" ?>
+
     &lt;package xmlns="http://mutan8.exout.net/x/" name="sub"&gt;
+
         &lt;func name="hoge" type="void" arg="null" &gt;<*>...</*>&lt;/func&gt;
+
     &lt;/package&gt;
 
 * **インクルード要素　include element**
