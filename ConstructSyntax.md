@@ -16,6 +16,10 @@
 
     processing、package以外の全ての要素
 
+  * 記述例
+
+    &lt;processing xmlns="http://mutan8.exout.net/x/"gt;&lt;/processing&gt;
+
 * **ライブラリコード要素　package element**
 
   X言語のライブラリコードであることを示すルート要素。
@@ -33,6 +37,10 @@
   * 包摂可能な子要素
 
     * func要素
+
+  * 記述例
+
+    &lt;package xmlns="http://mutan8.exout.net/x/" name="sub"&gt;&lt;/package&gt;
 
 * **インクルード要素　include element**
 
@@ -53,3 +61,7 @@
   * 包摂可能な子要素
 
     なし（空要素）
+
+  * 記述例
+
+    &lt;include path="../sample.x" /&gt;
