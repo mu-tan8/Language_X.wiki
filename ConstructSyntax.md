@@ -1,6 +1,6 @@
 # 構造構文(Construct Syntax)
 
-* **ソースコード要素　(element node) processing element**
+* **(element node型) ソースコード要素　processing element**
 
   X言語のソースコードであることを明示するルート要素。
 
@@ -8,13 +8,13 @@
 
   * 属性
 
-    * X言語名前空間　**(String型) xmlns (required)**
+    * (String型) X言語名前空間　**xmlns (required)**
 
       値：X言語の名前空間URN。
 
   * 包摂可能な子要素
 
-    (element node) processing、package以外の全ての要素
+    (element node型) processing、package以外の全ての要素
 
   * 記述例
 
@@ -22,17 +22,17 @@
 
     &lt;processing xmlns="http://mutan8.exout.net/x/"&gt;<*>...</*>&lt;/processing&gt;
 
-* **ライブラリコード要素　package element**
+* **(element node型) ライブラリコード要素　package element**
 
   X言語のライブラリコードであることを示すルート要素。
 
   * 属性
 
-    * X言語名前空間　**(String型) xmlns (required)**
+    * (String型) X言語名前空間　**xmlns (required)**
 
       値：X言語の名前空間URN。
 
-    * ライブラリ名　**(String型) name (required)**
+    * (String型) ライブラリ名　**name (required)**
 
       値：重複しないライブラリ名。
 
@@ -50,7 +50,7 @@
 
     &lt;/package&gt;
 
-* **インクルード要素　(element node) include element**
+* **(element node型) インクルード要素　include element**
 
   他のXMLファイルを読み込む要素。
 
@@ -60,7 +60,7 @@
 
   * 属性
 
-    * ファイルパス　**(String型) path (required)**
+    * (String型) ファイルパス　**path (required)**
 
       値：XMLファイルのファイルパス。
 
@@ -68,7 +68,7 @@
 
   * 包摂可能な子要素
 
-    (void) なし（空要素）
+    (void型) なし（空要素）
 
   * 記述例
 
