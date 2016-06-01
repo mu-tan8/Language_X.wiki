@@ -130,19 +130,53 @@
 
    条件分岐要素の条件式が真であった時に実行される要素。
 
-    **親要素は必ず条件分岐要素(if element)でなければならない**。
+    **親要素は必ず条件分岐要素(if element)**でなければならない。
 
  * **(element node型) 偽文要素　else element**
 
    条件分岐要素の条件式が偽であった時に実行される要素。
 
-    **親要素は必ず条件分岐要素(if element)でなければならない**。
+    **親要素は必ず条件分岐要素(if element)**でなければならない。
 
-* **値分岐要素　switch element**
+* **(element node型) 値分岐要素　switch element**
 
- * **真値文要素　case element**
+  式を評価し、その結果の値によって実行する要素を選択する要素。
 
- * **偽値文要素　default element**
+  該当する値のある条件値文要素を実行し、該当するものがなければ不一致文要素を実行する。
+
+  * 属性
+
+    * **(expr型) 式 select (required)**
+
+      * 値
+
+        (value型) 評価するリテラル文。
+
+  * 包摂可能な子要素 (required)
+
+    * case element (multiple)
+
+    * default element
+
+ * **(element node型) 条件値文要素　case element**
+
+    評価された式の値と条件値が一致した場合に実行される要素。
+
+    **親要素は必ず値分岐要素(switch element)**でなければならない。
+
+  * 属性
+
+    * **(value型) 式 value (required)**
+
+      * 値
+
+        (value型) 条件となるリテラル値。
+
+ * **(element node型) 不一致文要素　default element**
+
+    いずれの条件値文要素にも合致しなかった場合に実行される要素。
+
+    **親要素は必ず値分岐要素(switch element)**でなければならない。
 
 * **(func型) 関数宣言要素　func element**
 
@@ -208,7 +242,7 @@
 
     * continue element
 
-* **中断要素　break element**
+* **(void型) 中断要素　break element**
 
-* **再開要素　continue element**
+* **(void型) 再開要素　continue element**
  
