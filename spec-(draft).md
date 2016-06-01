@@ -45,7 +45,7 @@
 
   name($args)
 
-### 構造構文(Construct Syntax)  
+### [構造構文(Construct Syntax)](ConstructSyntax)
 
 * processing element
 
@@ -53,7 +53,7 @@
 
  * include element
 
-### 制御構文(Control Syntax)
+### [制御構文(Control Syntax)](ControlSyntax)
 
 * var element
 
