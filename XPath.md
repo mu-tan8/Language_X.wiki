@@ -2,19 +2,21 @@
 
 ### XPathの記法 (location step)
 
-  XPathはlocation stepと呼ばれる記法によってXMLの一部を
+  XPathは**location step**と呼ばれる記法によってXMLの一部を
 
-  参照する際に使用する直列表記法である。
+  直列的に参照する際に使用する表記法である。
 
   基本は以下の様に表記する。
 
-     **_axis_::_prefix_:_node_[_predicate_]**
+   **_axis_::_prefix_:_node_[_predicate_]**
 
-  axisはノード軸、prefix:nodeの部分をノードテスト、predicateは述部と呼ばれ、
+  _axis_はノード軸、_prefix:node_の部分をノードテスト、[_predicate_]は述部と呼ばれ、
 
   述部にはノードを選択するためのlocation stepを同様に書くことで、ノードの
 
-  絞り込み（限定条件）ができる。
+  絞り込み（限定条件）ができる。（述部は、不要であれば使う必要はない）
+
+  X言語ではXPathもまたx-リテラルとして使うことができる。
 
 ### AXIS（ノード軸）
 
@@ -34,7 +36,7 @@
 
   **_axis_::node()** ノードリスト
 
-  **attribute::node()** (**@*　**) 属性ノードリスト
+  **attribute::node()** (@) 属性ノードリスト
 
   **namespace::node()** 名前空間ノードリスト
 
