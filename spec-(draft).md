@@ -35,9 +35,9 @@
 
   **&lt;!--** _comment_ **--&gt;**
 
-* **[XPath](XPath)**
+* **[XPath(location step)](XPath)**
 
-  //axis::prefix:node[predication-step]
+  axis::prefix:node[predication-step]/location-step
 
 * **[リテラル値(x-literal value)](x literal)**
 
