@@ -35,6 +35,10 @@
 
   **&lt;!--** _comment_ **--&gt;**
 
+* **[XPath](XPath)**
+
+  //axis::prefix:node[predication-step]
+
 * **[リテラル値(x-literal value)](x literal)**
 
   1.765432
