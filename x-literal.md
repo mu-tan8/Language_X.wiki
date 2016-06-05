@@ -58,36 +58,3 @@ x-literal value
 * 配列（読出し） $変数名[数値]
 
 * 関数（呼び出し） 関数名(引数)
-
-### XPATH
-
-* AXIS（ノード軸）
-
-  ancestor:: 祖先ノード
-
-  parent:: (..) 親ノード
-
-  self:: (.) 自ノード
-
-  child:: 子ノード
-
-  descendant:: 子孫ノード
-
-* node test
-
-  _axis_::_node_ node要素ノード
-
-  _axis_::*　要素ノードリスト
-
-  _axis_::node() ノードリスト
-
-  attribute::node() (@*) 属性ノードリスト
-
-  namespace::node() 名前空間ノードリスト
-
-  _axis_::text() テキストノード
-
-  _axis_::comment() コメントノード
-
-  _axis_::processing-instruction() 処理命令ノード
-
