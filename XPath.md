@@ -8,7 +8,7 @@
 
   基本は以下の様に表記する。
 
-    **_axis_::_prefix_:_node__[predicate]_**
+   **_axis_::_prefix_:_node__[predicate]_**
 
   axisはノード軸、prefix:nodeの部分をノードテスト、predicateは述部と呼ばれ、
 
@@ -34,7 +34,7 @@
 
   **_axis_::node()** ノードリスト
 
-  **attribute::node()** (@*) 属性ノードリスト
+  **attribute::node()** (**@*　**) 属性ノードリスト
 
   **namespace::node()** 名前空間ノードリスト
 
