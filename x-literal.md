@@ -29,7 +29,7 @@ x-literal value
 
 * 文字列型(string)
 
-  空文字列 ''
+  空文字列 '' &amp;quot;&amp;quot;
 
   文字参照 '&amp;#000;'
 
@@ -67,9 +67,9 @@ x-literal value
 
     != 否定
 
-    &lt; &amp;lt; 小大
+    &lt; 小大 &amp;lt;
 
-    &gt; &amp;gt; 大小
+    &gt; 大小 &amp;gt;
 
   * 論理演算子
 
