@@ -2,7 +2,7 @@
 
 ### XPathの記法 (location step)
 
-  XPathは**location step**と呼ばれる記法によってXMLの一部を
+  XPathとは、**location step**と呼ばれる記法によってXMLの一部を
 
   直列的に参照する際に使用する表記法である。
 
@@ -10,7 +10,7 @@
 
    **_axis_::_prefix_:_node_[_predicate_]**
 
-  _axis_はノード軸、_prefix:node_の部分をノードテスト、[_predicate_]は述部と呼ばれ、
+  _axis_::はノード軸、_prefix:node_の部分をノードテスト、[_predicate_]は述部と呼ばれ、
 
   述部にはノードを選択するためのlocation stepを同様に書くことで、ノードの
 
@@ -18,15 +18,17 @@
 
   X言語ではXPathもまたx-リテラルとして使うことができる。
 
+  （X言語の構文は、XPath様の記法で書くこともまた可能である）
+
 ### AXIS（ノード軸）
 
   **ancestor::** 祖先ノード
 
-  **parent::** 親ノード (**..**)
+  **parent::** 親ノード (**../**)
 
-  **self::** 自ノード (**.**)
+  **self::** 自ノード (**./**)
 
-  **child::** 子ノード ()
+  **child::** 子ノード (軸を省略する)
 
   **descendant::** 子孫ノード
 
