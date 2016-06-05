@@ -8,7 +8,7 @@
 
   基本は以下の様に表記する。
 
-   **_axis_::_prefix_:_node__[predicate]_**
+     **_axis_::_prefix_:_node_[_predicate_]**
 
   axisはノード軸、prefix:nodeの部分をノードテスト、predicateは述部と呼ばれ、
 
