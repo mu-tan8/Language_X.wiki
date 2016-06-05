@@ -67,6 +67,12 @@ x-literal value
 
     != 否定
 
-    < 小大
+    &lt; &amp;lt; 小大
 
-    > 大小
+    &gt; &amp;gt; 大小
+
+  * 論理演算子
+
+    or 論理和
+
+    and 論理積
