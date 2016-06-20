@@ -98,7 +98,7 @@
 
   * 包摂可能な子要素 (exclusive)
 
-    (value型) processing、package、var以外の要素、テキスト。
+    (value型) source、package、var以外の要素、テキスト。
 
     但し、value、select属性とは排他である。
 
@@ -216,7 +216,7 @@
 
   * 包摂可能な要素
 
-    * processing、package以外の要素、テキスト
+    * source、package以外の要素、テキスト
 
     * break element
 
@@ -236,7 +236,7 @@
 
   * 包摂可能な要素
 
-    * processing、package以外の要素、テキスト
+    * source、package以外の要素、テキスト
 
     * break element
 
