@@ -1,6 +1,6 @@
 # 構造構文(Construct Syntax)
 
-* **(element node型) ソースコード要素　processing element**
+* **(element node型) ソースコード要素　source element**
 
   X言語のソースコードであることを明示するルート要素。
 
@@ -14,13 +14,13 @@
 
   * 包摂可能な子要素
 
-    (element node型) processing、package以外の全ての要素
+    (element node型) source、package以外の全ての要素
 
   * 記述例
 
     <?xml version="1.0" ?>
 
-    &lt;processing xmlns="http://mutan8.exout.net/x/"&gt;<*>...</*>&lt;/processing&gt;
+    &lt;source xmlns="http://mutan8.exout.net/x/"&gt;<*>...</*>&lt;/source&gt;
 
 * **(element node型) ライブラリコード要素　package element**
 
