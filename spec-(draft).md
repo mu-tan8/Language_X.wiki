@@ -51,7 +51,7 @@
 
 ### [構造構文(Construct Syntax)](ConstructSyntax)
 
-* processing element
+* source element
 
 * package element
 
