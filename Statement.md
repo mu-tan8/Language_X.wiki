@@ -12,7 +12,7 @@
 
   よって、X言語における宣言は以下のみである。
 
-  **&lt;?xml version="1.0" encoding="_charset-name_" ?&gt;**
+    **&lt;?xml version="1.0" encoding="_charset-name_" ?&gt;**
 
   **xml宣言は**全てのX言語ソースコードにおいて**ファイルの先頭に必ず一つ**
 
@@ -32,7 +32,7 @@
 
   処理命令の一般的な書式は以下である。
 
-  **&lt;?_processing-instruction-name_ _processing-instruction-target_ ?&gt;**
+    **&lt;?_processing-instruction-name_ _processing-instruction-target_ ?&gt;**
 
   （xml宣言の書式と似ているが処理命令ノードは**xml宣言ではない**）
 
@@ -54,9 +54,9 @@
 
   以下は、その書式である。
 
-  **&lt;_element-name_&gt;**_element-value_**&lt;/_element-name_&gt;**
+    **&lt;_element-name_&gt;**_element-value_**&lt;/_element-name_&gt;**
 
-  **&lt;_element-name_** attribute-name="attribute-value" **/&gt;**
+    **&lt;_element-name_** attribute-name="attribute-value" **/&gt;**
 
   上の書式は要素の値を持つ要素の書式であり、その下の書式は
 
@@ -80,15 +80,15 @@
 
   名前空間の一般的な書式は要素ノードを含めて以下である。
 
-  &lt;**_prefix_:**element-name **xmlns:_prefix_="_URN_"** /&gt;
+  &lt;**_prefix_**:element-name **xmlns:_prefix_="_URN_"** /&gt;
 
   &lt;element-name **xmlns="_URN_"** /&gt;
 
-  上の書式の_prefix_とは**_URN_に紐付いた_URN_のエイリアスとなる名前**である。
+  上の書式の _prefix_ とは**_URN_に紐付いた_URN_のエイリアスとなる名前**である。
 
-  即ち、同じ_prefix_の付いている要素や属性は同じ名前空間に
+  即ち、同じ _prefix_ の付いている要素や属性は同じ名前空間に
 
-  属した要素であるということである。（_prefix_は**xml以外**であれば
+  属した要素であるということである。（ _prefix_ は**xml以外**であれば
 
   **要素名と同じ書式で好きな名前を付けることができる**）
 
@@ -100,7 +100,7 @@
 
   （属性ノードと書式が似ているが、名前空間ノードは**属性ノードではない**）
 
-  そして、_URN_とはURLのような形式の値である。
+  そして、 _URN_ とはURLのような形式の値である。
 
   _scheme_://_virtualhostname_/_path_/
 
