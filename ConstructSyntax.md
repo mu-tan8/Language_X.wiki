@@ -18,9 +18,8 @@
 
   * 記述例
 
-    <?xml version="1.0" ?>
-
-    &lt;source xmlns="http://mutan8.exout.net/x/"&gt;<*>...</*>&lt;/source&gt;
+         <?xml version="1.0" ?>
+         <source xmlns="http://x-language.net/x/"><*>...</*></source>
 
 * **(element node型) ライブラリコード要素　package element**
 
@@ -42,13 +41,8 @@
 
   * 記述例
 
-    <?xml version="1.0" ?>
-
-    &lt;package xmlns="http://mutan8.exout.net/x/" name="sub"&gt;
-
-      &lt;func name="hoge" type="void" arg="null" &gt;<*>...</*>&lt;/func&gt;
-
-    &lt;/package&gt;
+        <?xml version="1.0" ?>
+        <package xmlns="http://x-language.net/x/" name="sub"><*>...</*></package>
 
 * **(element node型) インクルード要素　include element**
 
@@ -72,4 +66,6 @@
 
   * 記述例
 
-    &lt;include path="../sample.x" /&gt;
+        <source xmlns="http://x-language.net/x/">
+          <include path="../sample.x" />
+        </source>
