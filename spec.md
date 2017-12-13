@@ -11,7 +11,11 @@
 
   &lt;_prefix_:_root-element-name_ xmlns:_prefix_="_URN_"&gt;
 
-    &lt;_prefix_:_element-name_ _attribute-name_="_attribute-value_"&gt;element-value&lt;/_prefix_:_element-name_&gt;
+    &lt;_prefix_:_element-name2_ _attribute-name_="_attribute-value_"&gt;
+
+    &lt;_prefix_:_element-name3_&gt; &lt;![CDATA[ literal or text ]]&gt; &lt;/_prefix_:_element-name3_&gt;
+
+    &lt;/_prefix_:_element-name2_&gt;
 
     &lt;_prefix_:_element-name_ /&gt;
 
@@ -29,13 +33,13 @@
 
 * **[リテラル値(x-literal value)](x-literal)**
 
-  1.765432
+  **(number)** 1.765432
 
-  'string'
+  **(string)** 'string'
 
-  $name[$index]
+  **(variable/array)** $name[$index]
 
-  name($args)
+  **(function)** name($args)
 
 ### [構造構文(Construct Syntax)](ConstructSyntax)
 
