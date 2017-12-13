@@ -67,19 +67,67 @@
 
 * var element
 
+  **&lt;var name="**_var-name_**" type="**_var-type_**"&gt;**
+
+  &lt;_any-control-and-construct-elements_&gt;...&lt;/_any-control-and-construct-elements_&gt;
+
+  **&lt;/var&gt;**
+
 * const element
 
 * if element
 
+  **&lt;if test="**_boolean-value_**"&gt;**
+
+  **&lt;then&gt;**...**&lt;/then&gt;**
+
+  **&lt;else&gt;**...**&lt;/else&gt;**
+
+  **&lt;/if&gt;**
+
   * then element (if element only use element)
+
+  **&lt;then&gt;**
+
+  &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
+
+  **&lt;/then&gt;**
 
   * else element (if element only use element)
 
+  **&lt;else&gt;**
+
+  &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
+
+  **&lt;/else&gt;**
+
 * switch element
+
+  **&lt;switch select="**_select-var_**"&gt;**
+
+  **&lt;case value="**_value-1_**"&gt;**...**&lt;/case&gt;**
+
+  **&lt;case value="**_value-2_**"&gt;**...**&lt;/case&gt;**
+
+  **&lt;default&gt;**...**&lt;/default&gt;**
+
+  **&lt;/switch&gt;**
 
   * case element (switch element only use element)
 
+  **&lt;case value="**_select-var-value_**"&gt;**
+
+  &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
+
+  **&lt;/case&gt;**
+
   * default element (switch element only use element)
+
+  **&lt;default&gt;**
+
+  &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
+
+  **&lt;/default&gt;**
 
 * func element
 
