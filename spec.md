@@ -45,9 +45,23 @@
 
 * source element (root element)
 
+  **&lt;source xmlns="**_scheme_://_virtualhostname_/_path_/**"&gt;**
+
+  &lt;_other-elements_&gt;...&lt;/_other-elements_&gt;
+
+  **&lt;/source&gt;**
+
 * package element (root element)
 
+  **&lt;package xmlns="**_scheme_://_virtualhostname_/_path_/**" name="**_class-name_**"&gt;**
+
+  &lt;_other-elements_&gt;...&lt;/_other-elements_&gt;
+
+  **&lt;/package&gt;**
+
   * include element
+
+    **&lt;include path="**_x-file-path_**" /&gt;**
 
 ### [制御構文(Control Syntax)](ControlSyntax)
 
