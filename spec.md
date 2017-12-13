@@ -9,7 +9,9 @@
 
   &lt;!-- comment node --&gt;
 
-  &lt;_prefix_:_root-element-name_ xmlns:_prefix_="_URN_"&gt;
+  &lt;_prefix_:_root-element-name_ xmlns:_prefix_="_scheme_://_virtualhostname_/_path_/"&gt;
+
+    &lt;_prefix_:_element-name_ /&gt;
 
     &lt;_prefix_:_element-name2_ _attribute-name_="_attribute-value_"&gt;
 
@@ -17,15 +19,13 @@
 
     &lt;/_prefix_:_element-name2_&gt;
 
-    &lt;_prefix_:_element-name_ /&gt;
-
   &lt;/_prefix_:_root-element-name_&gt;
 
 * **[XPath(location step)](XPath)**
 
   * location-step
 
-    _axis_::prefix:node[_predication-step_]/_location-step_
+    **(node:value)** _axis_::prefix:node[_predication-step_]/_location-step_
 
   * predication-step
 
@@ -37,9 +37,9 @@
 
   **(string)** 'string'
 
-  **(variable/array)** $name[$index]
+  **(variable|array:value)** $name[$index]
 
-  **(function)** name($args)
+  **(function:value)** name($args)
 
 ### [構造構文(Construct Syntax)](ConstructSyntax)
 
