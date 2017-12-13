@@ -1,6 +1,6 @@
 # 基礎構文(Basic Statement)
 
- X言語はXML1.0に準拠した記法で記述されるプログラミング言語の一種である。
+ X言語は**XML1.0**に準拠した記法で記述されるプログラミング言語の一種である。
 
  その基礎構文は、XML1.0に従い木構造で表現されるようなマークアップ形式を取る。
 
@@ -12,7 +12,7 @@
 
   よって、X言語における宣言は以下のみである。
 
-    **&lt;?xml version="1.0" encoding="_charset-name_" ?&gt;**
+      <?xml version="1.0" encoding="charset-name" ?>
 
   **xml宣言は**全てのX言語ソースコードにおいて**ファイルの先頭に必ず一つ**
 
@@ -32,7 +32,7 @@
 
   処理命令の一般的な書式は以下である。
 
-    **&lt;?_processing-instruction-name_ _processing-instruction-target_ ?&gt;**
+      <?processing-instruction-name processing-instruction-target ?>
 
   （xml宣言の書式と似ているが処理命令ノードは**xml宣言ではない**）
 
@@ -54,9 +54,9 @@
 
   以下は、その書式である。
 
-    **&lt;_element-name_&gt;**_element-value_**&lt;/_element-name_&gt;**
+      <element-name>element-value></element-name>
 
-    **&lt;_element-name_** attribute-name="attribute-value" **/&gt;**
+      <element-name attribute-name="attribute-value" />
 
   上の書式は要素の値を持つ要素の書式であり、その下の書式は
 
@@ -80,11 +80,11 @@
 
   名前空間の一般的な書式は要素ノードを含めて以下である。
 
-  &lt;**_prefix_**:element-name **xmlns:_prefix_="_URN_"** /&gt;
+      <prefix:element-name xmlns:prefix="URN" />
 
-  &lt;element-name **xmlns="_URN_"** /&gt;
+      <element-name xmlns="URN" />
 
-  上の書式の _prefix_ とは**_URN_に紐付いた_URN_のエイリアスとなる名前**である。
+  上の書式の _prefix_ とは ** _URN_ に紐付いた _URN_ のエイリアスとなる名前** である。
 
   即ち、同じ _prefix_ の付いている要素や属性は同じ名前空間に
 
@@ -102,7 +102,7 @@
 
   そして、 _URN_ とはURLのような形式の値である。
 
-  _scheme_://_virtualhostname_/_path_/
+      scheme://virtualhostname/path/
 
   名前空間ノードは、一つの**要素ノードに一対の組のノードを複数含む**
 
@@ -118,7 +118,7 @@
 
   書式は要素ノードを含めて以下となる。
 
-  &lt;element-name **_attribute-name_="_attribute-value_"** /&gt;
+      <element-name attribute-name="attribute-value" />
 
   属性ノードは、一つの**要素ノードに一対の組のノードを複数含む**
 
@@ -134,7 +134,7 @@
 
   以下の**CDATAセクションという書式で括る必要がある**。
 
-  **&lt;![CDATA[** _literal or text or others_ **]]&gt;**
+      <![CDATA[ literal or text or others ]]>
 
 * **コメントノード(comment node)**
 
@@ -146,7 +146,7 @@
 
   書式は以下である。
 
-  **&lt;!--** _comment_ **--&gt;**
+      <!-- comment -->
 
   コメントノードは**例外を除いて任意の場所に複数含むことができる**。
 
