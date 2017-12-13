@@ -37,7 +37,13 @@
 
 * **[XPath(location step)](XPath)**
 
-  _axis::_prefix:node[_predication-step_]/_location-step_
+  * location-step
+
+    _axis_::prefix:node[_predication-step_]/_location-step_
+
+  * predication-step
+
+    **(boolean)** _location-step_
 
 * **[リテラル値(x-literal value)](x literal)**
 
