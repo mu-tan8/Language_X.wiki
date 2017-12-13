@@ -5,7 +5,17 @@
 
 * **ノード(nodes)**
 
-  基本構文を参照せよ。
+  &lt;?xml version="1.0" encoding="_charset-name_"?&gt;
+
+  &lt;!-- comment node --&gt;
+
+  &lt;_prefix_:_root-element-name_ xmlns:_prefix_="_URN_"&gt;
+
+    &lt;_prefix_:_element-name_ _attribute-name_="_attribute-value_"&gt;element-value&lt;/_prefix_:_element-name_&gt;
+
+    &lt;_prefix_:_element-name_ /&gt;
+
+  &lt;/_prefix_:_root-element-name_&gt;
 
 * **[XPath(location step)](XPath)**
 
