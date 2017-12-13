@@ -12,7 +12,7 @@
 
   よって、X言語における宣言は以下のみである。
 
-  **<?xml version="1.0" encoding="_charset-name_" ?>**
+  **&lt;?xml version="1.0" encoding="_charset-name_" ?&gt;**
 
   **xml宣言は**全てのX言語ソースコードにおいて**ファイルの先頭に必ず一つ**
 
@@ -32,7 +32,7 @@
 
   処理命令の一般的な書式は以下である。
 
-  **<?_processing-instruction-name_ _processing-instruction-target_ ?>**
+  **&lt;?_processing-instruction-name_ _processing-instruction-target_ ?&gt;**
 
   （xml宣言の書式と似ているが処理命令ノードは**xml宣言ではない**）
 
@@ -92,9 +92,9 @@
 
   **要素名と同じ書式で好きな名前を付けることができる**）
 
-  その下の書式は_prefix_を除いた名前空間（デフォルト名前空間）
+  その下の書式は _prefix_ を除いた名前空間（デフォルト名前空間）
 
-  であり、同様に_prefix_が付いていない全ての要素と属性が
+  であり、同様に _prefix_ が付いていない全ての要素と属性が
 
   その名前空間に属していることを示している。
 
@@ -134,7 +134,7 @@
 
   以下の**CDATAセクションという書式で括る必要がある**。
 
-  **<![CDATA[** _literal or text or others_ **]]>**
+  **&lt;![CDATA[** _literal or text or others_ **]]&gt;**
 
 * **コメントノード(comment node)**
 
