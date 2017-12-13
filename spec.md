@@ -43,11 +43,11 @@
 
 ### [構造構文(Construct Syntax)](ConstructSyntax)
 
-* source element
+* source element (root element)
 
-* package element
+* package element (root element)
 
- * include element
+  * include element
 
 ### [制御構文(Control Syntax)](ControlSyntax)
 
@@ -57,27 +57,27 @@
 
 * if element
 
- * then element
+  * then element (if element only use element)
 
- * else element
+  * else element (if element only use element)
 
 * switch element
 
- * case element
+  * case element (switch element only use element)
 
- * default element
+  * default element (switch element only use element)
 
 * func element
 
- * return element
+  * return element (func element only use element)
 
 * for element
 
 * while element
 
- * break element
+  * break element (for or while element only use element)
 
- * continue element
+  * continue element (for or while element only use element)
  
 ### 演算子構文(Operator Syntax)
 
