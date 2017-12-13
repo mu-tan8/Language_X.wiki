@@ -5,11 +5,11 @@
 
 * **宣言(declare)**
 
-  **<?xml version="1.0" encoding="_charset-name_" ?>**
+  **&lt;?xml version="1.0" encoding="_charset-name_" ?&gt;**
 
 * **処理命令ノード(processing-instruction nodes)**
 
-  **<?_processing-instruction-name_ _processing-instruction-target_ ?>**
+  **&lt;?_processing-instruction-name_ _processing-instruction-target_ ?&gt;**
 
 * **要素ノード(element nodes)**
 
@@ -19,7 +19,7 @@
 
 * **名前空間ノード(namespace nodes)**
 
-  &lt;**_prefix_:**element-name **xmlns:_prefix_="_URN_"** /&gt;
+  &lt;**_prefix_**:element-name **xmlns:_prefix_="_URN_"** /&gt;
 
   &lt;element-name **xmlns="_URN_"** /&gt;
 
@@ -29,7 +29,7 @@
 
 * **テキストノード(text node)**
 
-  **<![CDATA[** _literal or text or others_ **]]>**
+  **&lt;![CDATA[** _literal or text or others_ **]]&gt;**
 
 * **コメントノード(comment nodes)**
 
@@ -37,7 +37,7 @@
 
 * **[XPath(location step)](XPath)**
 
-  axis::prefix:node[predication-step]/location-step
+  _axis::_prefix:node[_predication-step_]/_location-step_
 
 * **[リテラル値(x-literal value)](x literal)**
 
