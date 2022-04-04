@@ -47,7 +47,7 @@
 
   **&lt;source xmlns="**_scheme_://_virtualhostname_/_path_/**"&gt;**
 
-    &lt;_other-elements_&gt;...&lt;/_other-elements_&gt;
+    &lt;_otherwise-construct-elements_&gt;...&lt;/_otherwise-construct-elements_&gt;
 
   **&lt;/source&gt;**
 
@@ -55,7 +55,7 @@
 
   **&lt;package xmlns="**_scheme_://_virtualhostname_/_path_/**" name="**_class-name_**"&gt;**
 
-    &lt;_other-elements_&gt;...&lt;/_other-elements_&gt;
+    &lt;_otherwise-construct-elements_&gt;...&lt;/_otherwise-construct-elements_&gt;
 
   **&lt;/package&gt;**
 
@@ -69,7 +69,7 @@
 
   **&lt;var name="**_var-name_**" type="**_var-type_**"&gt;**
 
-    &lt;_any-control-and-construct-elements_&gt;...&lt;/_any-control-and-construct-elements_&gt;
+    &lt;_otherwise-control-and-construct-elements_&gt;...&lt;/_otherwise-control-and-construct-elements_&gt;
 
   **&lt;/var&gt;**
 
@@ -89,7 +89,7 @@
 
     **&lt;then&gt;**
 
-      &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
+      &lt;_otherwise-construct-elements_&gt;...&lt;/_otherwise-construct-elements_&gt;
 
     **&lt;/then&gt;**
 
@@ -97,7 +97,7 @@
 
     **&lt;else&gt;**
 
-      &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
+      &lt;_otherwise-construct-elements_&gt;...&lt;/_otherwise-construct-elements_&gt;
 
     **&lt;/else&gt;**
 
@@ -117,7 +117,7 @@
 
     **&lt;case value="**_select-var-value_**"&gt;**
 
-      &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
+      &lt;_otherwise-construct-elements_&gt;...&lt;/_otherwise-construct-elements_&gt;
 
     **&lt;/case&gt;**
 
@@ -125,7 +125,7 @@
 
     **&lt;default&gt;**
 
-      &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
+      &lt;_otherwise-construct-elements_&gt;...&lt;/_otherwise-construct-elements_&gt;
 
     **&lt;/default&gt;**
 
