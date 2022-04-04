@@ -143,9 +143,41 @@
  
 ### 演算子構文(Operator Syntax)
 
- * assign element
+* assign element
 
- * value element
+  **&lt;assign set="**_var_**"&gt;**
 
- * calc element
+  &lt;_otherwise-control-and-construct-elements_&gt;...&lt;/otherwise-control-and-construct-elements&gt;
+
+  **&lt;/assign&gt;**
+
+* value element
+
+  **&lt;value get="**_var_|_xpath_|_x-literal_**" /&gt;**
+
+  &lt;!-- or --&gt;
+
+  **&lt;value&gt;**
+
+  &lt;_otherwise-control-and-construct-elements_&gt;...&lt;/_otherwise-control-and-construct-elements_&gt;
+
+  **&lt;/value&gt;**
+
+* calc element
+
+  **&lt;calc method="**_add_|_sub_|_mul_|_div_|_mod_**"&gt;**
+
+  &lt;value&gt;_any number_&lt;/value&gt;
+
+  &lt;value get="_num-var_" /&gt;
+
+  &lt;calc method="_someone_"&gt;
+
+  &lt;value&gt;_any number_&lt;/value&gt;
+
+  &lt;value get="_num-var_" /&gt;
+
+  &lt;/calc&gt;
+
+  **&lt;/calc&gt;**
 
