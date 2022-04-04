@@ -33,7 +33,7 @@
 
 * **[リテラル値(x-literal value)](x-literal)**
 
-  **(number)** 1.765432
+  **(number)** -1.765432
 
   **(string)** 'string'
 
@@ -43,33 +43,33 @@
 
 ### [構造構文(Construct Syntax)](ConstructSyntax)
 
-* source element (root element)
+* source element (top element)
 
   **&lt;source xmlns="**_scheme_://_virtualhostname_/_path_/**"&gt;**
 
-  &lt;_other-elements_&gt;...&lt;/_other-elements_&gt;
+    &lt;_other-elements_&gt;...&lt;/_other-elements_&gt;
 
   **&lt;/source&gt;**
 
-* package element (root element)
+* package element (top element)
 
   **&lt;package xmlns="**_scheme_://_virtualhostname_/_path_/**" name="**_class-name_**"&gt;**
 
-  &lt;_other-elements_&gt;...&lt;/_other-elements_&gt;
+    &lt;_other-elements_&gt;...&lt;/_other-elements_&gt;
 
   **&lt;/package&gt;**
 
-  * include element
-
-    **&lt;include path="**_x-file-path_**" /&gt;**
-
 ### [制御構文(Control Syntax)](ControlSyntax)
+
+* include element (empty element)
+
+  **&lt;include src="**_x-file-path_**" /&gt;**
 
 * var element
 
   **&lt;var name="**_var-name_**" type="**_var-type_**"&gt;**
 
-  &lt;_any-control-and-construct-elements_&gt;...&lt;/_any-control-and-construct-elements_&gt;
+    &lt;_any-control-and-construct-elements_&gt;...&lt;/_any-control-and-construct-elements_&gt;
 
   **&lt;/var&gt;**
 
@@ -77,69 +77,69 @@
 
 * if element
 
-  **&lt;if test="**_boolean-value_**"&gt;**
+  **&lt;if cond="**_boolean-value_**"&gt;**
 
-  **&lt;then&gt;**...**&lt;/then&gt;**
+    **&lt;then&gt;**...**&lt;/then&gt;**
 
-  **&lt;else&gt;**...**&lt;/else&gt;**
+    **&lt;else&gt;**...**&lt;/else&gt;**
 
   **&lt;/if&gt;**
 
-  * then element (if element only use element)
+  * then element (used only in "if element")
 
-  **&lt;then&gt;**
+    **&lt;then&gt;**
 
-  &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
+      &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
 
-  **&lt;/then&gt;**
+    **&lt;/then&gt;**
 
-  * else element (if element only use element)
+  * else element (used only in "if element")
 
-  **&lt;else&gt;**
+    **&lt;else&gt;**
 
-  &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
+      &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
 
-  **&lt;/else&gt;**
+    **&lt;/else&gt;**
 
 * switch element
 
   **&lt;switch select="**_select-var_**"&gt;**
 
-  **&lt;case value="**_value-1_**"&gt;**...**&lt;/case&gt;**
+    **&lt;case value="**_value-1_**"&gt;**...**&lt;/case&gt;**
 
-  **&lt;case value="**_value-2_**"&gt;**...**&lt;/case&gt;**
+    **&lt;case value="**_value-2_**"&gt;**...**&lt;/case&gt;**
 
-  **&lt;default&gt;**...**&lt;/default&gt;**
+    **&lt;default&gt;**...**&lt;/default&gt;**
 
   **&lt;/switch&gt;**
 
-  * case element (switch element only use element)
+  * case element (used only in "switch element")
 
-  **&lt;case value="**_select-var-value_**"&gt;**
+    **&lt;case value="**_select-var-value_**"&gt;**
 
-  &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
+      &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
 
-  **&lt;/case&gt;**
+    **&lt;/case&gt;**
 
-  * default element (switch element only use element)
+  * default element (used only in "switch element")
 
-  **&lt;default&gt;**
+    **&lt;default&gt;**
 
-  &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
+      &lt;_any-construct-elements_&gt;...&lt;/_any-construct-elements_&gt;
 
-  **&lt;/default&gt;**
+    **&lt;/default&gt;**
 
 * func element
 
-  * return element (func element only use element)
+  * return element (used only in "func element")
 
 * for element
 
 * while element
 
-  * break element (for or while element only use element)
+  * break element (used only in "for element" or "while element")
 
-  * continue element (for or while element only use element)
+  * continue element (used only in "for element" or "while element")
  
 ### 演算子構文(Operator Syntax)
 
