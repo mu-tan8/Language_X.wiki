@@ -163,11 +163,9 @@
 
   **&lt;/value&gt;**
 
-* calc element
+* calc element (nest-able element)
 
   **&lt;calc method="**_add_|_sub_|_mul_|_div_|_mod_**"&gt;**
-
-  &lt;value&gt;_any number_&lt;/value&gt;
 
   &lt;value get="_num-var_" /&gt;
 
