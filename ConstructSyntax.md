@@ -43,29 +43,3 @@
 
         <?xml version="1.0" ?>
         <package xmlns="http://x-language.net/x/" name="sub"><*>...</*></package>
-
-* **(element node型) インクルード要素　include element**
-
-  他のXMLファイルを読み込む要素。
-
-  この要素を明記した時点でXMLファイルがX言語として読み込まれ、
-
-  必要であれば実行される。
-
-  * 属性
-
-    * (String型) ファイルパス　**path (required)**
-
-      値：XMLファイルのファイルパス。
-
-      読み込むファイルは妥当なX言語ファイルでなければならない。
-
-  * 包摂可能な子要素
-
-    (void型) なし（空要素）
-
-  * 記述例
-
-        <source xmlns="http://x-language.net/x/">
-          <include path="../sample.x" />
-        </source>
