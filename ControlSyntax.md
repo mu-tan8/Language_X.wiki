@@ -1,5 +1,31 @@
 # 制御構文(Control Syntax)
 
+* **(element node型) インクルード要素　include element**
+
+  他のXMLファイルを読み込む要素。
+
+  この要素を明記した時点でXMLファイルがX言語として読み込まれ、
+
+  即時実行される。
+
+  * 属性
+
+    * (String型) ファイルパス　**src (required)**
+
+      値：XMLファイルのファイルパス。
+
+      読み込むファイルは妥当なX言語ファイルでなければならない。
+
+  * 包摂可能な子要素
+
+    (void型) なし（空要素）
+
+  * 記述例
+
+        <source xmlns="http://x-language.net/x/">
+          <include src="../sample.x" />
+        </source>
+
 * **(void型) 変数宣言要素　var element**
 
   変数を宣言する要素。その変数を使う以前に宣言しなければならない。
@@ -114,7 +140,7 @@
 
   * 属性
 
-    * **(expr型) 条件式 test (required)**
+    * **(expr型) 条件式 cond (required)**
 
       * 値
 
@@ -210,7 +236,7 @@
 
     * (expr型) 初回実行式　do
 
-    * (expr型) 条件式　test
+    * (expr型) 条件式　cond
 
     * (expr型) 増減式　next
 
@@ -228,7 +254,7 @@
 
   * 属性
 
-    * **(expr型) 条件式　test (required)**
+    * **(expr型) 条件式　cond (required)**
 
       * 値
 
